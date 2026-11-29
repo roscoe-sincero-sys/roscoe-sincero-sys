@@ -19,8 +19,6 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 </p>
 <!-- DEAD_BUTTONS_END -->
 
-Test: https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_07_Required_Field.mp4
-
 **Vibe coders:** They work in 12-hour shifts pressing **Enter**. I do it as a hobby. My AI has the brains. I have the carpal tunnel.
 
 **AI Whisperers:** The quieter, shyer fork of vibe coders.
