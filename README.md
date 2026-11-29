@@ -2,6 +2,23 @@
 
 I design SQL Server databases (I think) by day, and stumble with AI tools by night. Main AI models se baat karta hoon, taaki aapko na karni pade.
 
+**Dead Buttons Theater:** A cozy online screening room for short, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
+
+<!-- DEAD_BUTTONS_START -->
+<!-- dead-buttons-file: Dead_Buttons_02_For_the_Record.mp4 -->
+<p align="center">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-02">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-02.jpg" alt="Watch EP. 02 — For the Record on Dead Buttons Theater" width="720">
+  </a>
+  <br>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-02">EP. 02 — For the Record</a></b> (1:14) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_02_For_the_Record.mp4">Direct MP4</a>
+  <br>
+  <i>A license review that invokes 1997 thirty-day shareware logic.</i>
+  <br>
+  <sub>🎲 Random episode updated: Nov 29, 2026 at 18:17 UTC</sub>
+</p>
+<!-- DEAD_BUTTONS_END -->
+
 **Vibe coders:** They work in 12-hour shifts pressing **Enter**. I do it as a hobby. My AI has the brains. I have the carpal tunnel.
 
 **AI Whisperers:** The quieter, shyer fork of vibe coders.
@@ -31,7 +48,7 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 
 **Vibe speakers:** ✈️ Oh, stewardess, I speak vibe. 
 
-Speaking in 7,170 languages using AI. Cebuano/Bisaya, Catalan, Deutsch, Castellano, français, Swahili, Arabic, Afrikaans, Farsi, Hindi, English, jive, C#.  
+Speaking in 7,170 languages using AI. Cebuano/Bisayan, Catalan, Deutsch, Castellano, français, Swahili, Arabic, Afrikaans, Farsi, Hindi, English, jive, C#.  
 
 No hablo ninguno de ellos.
 
