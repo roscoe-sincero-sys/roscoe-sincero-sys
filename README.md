@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_60_Temporary_Access.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_66_Governance_Review.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-60">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-60.jpg" alt="Watch EP. 60 — Temporary Access on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-66">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-66.jpg" alt="Watch EP. 66 — Governance Review on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-60">EP. 60 — Temporary Access</a></b> (0:42) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_60_Temporary_Access.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-66">EP. 66 — Governance Review</a></b> (0:49) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_66_Governance_Review.mp4">Direct MP4</a>
   <br>
-  <i>Pinky gets restart access for one minute and spends it on four pages of conditions.</i>
+  <i>The approver redacts her own name, then routes the review of her approval to herself.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 1, 2026 at 07:43 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 2, 2026 at 05:44 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
