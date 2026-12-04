@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_79_Passed_With_Flying_Colors.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_65_As_Written.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-79">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-79.jpg" alt="Watch EP. 79 — Passed With Flying Colors on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-65">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-65.jpg" alt="Watch EP. 65 — As Written on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-79">EP. 79 — Passed With Flying Colors</a></b> (2:27) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_79_Passed_With_Flying_Colors.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-65">EP. 65 — As Written</a></b> (0:40) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_65_As_Written.mp4">Direct MP4</a>
   <br>
-  <i>Daisy's procedure passes in a wiped test database, then hits a primary key violation in production.</i>
+  <i>The objection goes in the draft, which the board can't see, and the approved minutes leave it out.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 3, 2026 at 07:06 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 4, 2026 at 06:46 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
