@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_19_The_Parking_Lot.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_67_Ready_for_Rollout.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-19">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-19.jpg" alt="Watch EP. 19 — The Parking Lot on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-67">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-67.jpg" alt="Watch EP. 67 — Ready for Rollout on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-19">EP. 19 — The Parking Lot</a></b> (1:06) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_19_The_Parking_Lot.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-67">EP. 67 — Ready for Rollout</a></b> (0:41) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_67_Ready_for_Rollout.mp4">Direct MP4</a>
   <br>
-  <i>Where great questions go to await a follow-up that never arrives.</i>
+  <i>The rewritten process has the same two buttons. Neither one does anything, and it ships as ready.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 6, 2026 at 03:16 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 6, 2026 at 11:59 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
