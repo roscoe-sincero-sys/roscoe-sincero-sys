@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_74_Fuzzy_by_Design.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_51_Source_of_Truth.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-74">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-74.jpg" alt="Watch EP. 74 — Fuzzy by Design on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-51">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-51.jpg" alt="Watch EP. 51 — Source of Truth on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-74">EP. 74 — Fuzzy by Design</a></b> (3:18) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_74_Fuzzy_by_Design.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-51">EP. 51 — Source of Truth</a></b> (0:38) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_51_Source_of_Truth.mp4">Direct MP4</a>
   <br>
-  <i>Will gets two days to move OSHA data out of Access 1.0, and forty-five revisions before he writes a line.</i>
+  <i>The director has Finance's log with a six-minute recovery. It is read only, and the dashboard has already been printed.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 7, 2026 at 13:12 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 8, 2026 at 02:57 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
