@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_60_Temporary_Access.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_80_The_Missing_Player.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-60">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-60.jpg" alt="Watch EP. 60 — Temporary Access on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-80">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-80.jpg" alt="Watch EP. 80 — The Missing Player on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-60">EP. 60 — Temporary Access</a></b> (0:42) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_60_Temporary_Access.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-80">EP. 80 — The Missing Player</a></b> (1:49) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_80_The_Missing_Player.mp4">Direct MP4</a>
   <br>
-  <i>Pinky gets restart access for one minute and spends it on four pages of conditions.</i>
+  <i>Four people read Brain's meeting invite for fifty-five minutes while waiting for its author to join.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 9, 2026 at 01:17 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 9, 2026 at 14:46 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
