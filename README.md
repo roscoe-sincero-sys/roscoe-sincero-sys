@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_52_Replace_Page_Two.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_34_Put_It_on_My_Tab.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-52">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-52.jpg" alt="Watch EP. 52 — Replace Page Two on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-34">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-34.jpg" alt="Watch EP. 34 — Put It on My Tab on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-52">EP. 52 — Replace Page Two</a></b> (0:42) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_52_Replace_Page_Two.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-34">EP. 34 — Put It on My Tab</a></b> (0:47) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_34_Put_It_on_My_Tab.mp4">Direct MP4</a>
   <br>
-  <i>The correction replaces page two and refers to a corrected summary that goes out next month.</i>
+  <i>Keyboard navigation passes: every active control visited twice. Pay Now was never one of them.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 10, 2026 at 22:32 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 11, 2026 at 12:00 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
