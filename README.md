@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_96_Thoroughly_Copied.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_10_All_Tests_Passed.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-96">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-96.jpg" alt="Watch EP. 96 — Thoroughly Copied on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-10">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-10.jpg" alt="Watch EP. 10 — All Tests Passed on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-96">EP. 96 — Thoroughly Copied</a></b> (3:28) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_96_Thoroughly_Copied.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-10">EP. 10 — All Tests Passed</a></b> (1:02) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_10_All_Tests_Passed.mp4">Direct MP4</a>
   <br>
-  <i>Brain brings in the Spreadsheet as a Service vendor to ask why four folders were never copied, while the copies sit on screen.</i>
+  <i>Green across the board—just right before the last button change.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 16, 2026 at 06:57 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 16, 2026 at 17:56 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
