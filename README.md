@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_86_The_Free_Credit_Postmortem.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_35_Every_Five_Minutes.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-86">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-86.jpg" alt="Watch EP. 86 — The Free Credit Postmortem on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-35">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-35.jpg" alt="Watch EP. 35 — Every Five Minutes on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-86">EP. 86 — The Free Credit Postmortem</a></b> (2:51) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_86_The_Free_Credit_Postmortem.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-35">EP. 35 — Every Five Minutes</a></b> (0:44) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_35_Every_Five_Minutes.mp4">Direct MP4</a>
   <br>
-  <i>Brain walks through ten thousand spent credits: twenty-four approval buttons, a fifty-column full-stack rule, and a login that needs itself to log in.</i>
+  <i>A seven-minute payment test scheduled every five minutes, then every minute to catch up.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 17, 2026 at 05:45 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 17, 2026 at 12:55 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
