@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_94_Out_All_Day.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_77_Rain_Down_Your_Access_Remastered.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-94">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-94.jpg" alt="Watch EP. 94 — Out All Day on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-77">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-77.jpg" alt="Watch EP. 77 — Rain Down Your Access Remastered on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-94">EP. 94 — Out All Day</a></b> (1:59) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_94_Out_All_Day.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-77">EP. 77 — Rain Down Your Access Remastered</a></b> (2:48) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_77_Rain_Down_Your_Access_Remastered.mp4">Direct MP4</a>
   <br>
-  <i>Brain is out of office for the 8 A.M. stand-up, calls her own at 3:52 to an empty room, and reports that there is no update.</i>
+  <i>Ruchie walks Will through the Reset Password button while Brain prescribes a cloud batch that rains down access.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 19, 2026 at 16:58 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 19, 2026 at 20:14 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
