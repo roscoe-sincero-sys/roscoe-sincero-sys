@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_37_Direct_Link.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_68_Two_Buttons_Two_Jobs.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-37">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-37.jpg" alt="Watch EP. 37 — Direct Link on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-68">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-68.jpg" alt="Watch EP. 68 — Two Buttons Two Jobs on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-37">EP. 37 — Direct Link</a></b> (0:45) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_37_Direct_Link.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-68">EP. 68 — Two Buttons Two Jobs</a></b> (0:53) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_68_Two_Buttons_Two_Jobs.mp4">Direct MP4</a>
   <br>
-  <i>The direct link to the invoice survives sign-in and arrives at Home.</i>
+  <i>QA writes down what each button should do: approve, or send it back to Harry.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 20, 2026 at 14:28 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 20, 2026 at 19:17 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
