@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_09_Off_the_Record.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_85_Ready_After_Testing.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-09">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-09.jpg" alt="Watch EP. 09 — Off the Record on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-85">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-85.jpg" alt="Watch EP. 85 — Ready After Testing on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-09">EP. 09 — Off the Record</a></b> (1:06) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_09_Off_the_Record.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-85">EP. 85 — Ready After Testing</a></b> (2:04) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_85_Ready_After_Testing.mp4">Direct MP4</a>
   <br>
-  <i>Said while the red recording indicator is visibly blinking.</i>
+  <i>Will's one-rule fix passes the good file twice, blocks the bad one, and goes live without Brain's branch.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 19, 2026 at 23:01 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 20, 2026 at 01:52 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
