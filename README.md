@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_47_Missing_Values.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_92_Click_Better.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-47">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-47.jpg" alt="Watch EP. 47 — Missing Values on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-92">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-92.jpg" alt="Watch EP. 92 — Click Better on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-47">EP. 47 — Missing Values</a></b> (0:38) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_47_Missing_Values.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-92">EP. 92 — Click Better</a></b> (1:36) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_92_Click_Better.mp4">Direct MP4</a>
   <br>
-  <i>No outage means no recovery time, so the chart gets a zero and a footnote that only shows on hover.</i>
+  <i>Brain takes over the hyperlink at midnight, Valerie verifies it without clicking, and Pinky is told to click better.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 21, 2026 at 15:02 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 21, 2026 at 22:35 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
