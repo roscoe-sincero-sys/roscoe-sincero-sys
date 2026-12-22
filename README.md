@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_61_Before_and_After.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_47_Missing_Values.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-61">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-61.jpg" alt="Watch EP. 61 — Before and After on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-47">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-47.jpg" alt="Watch EP. 47 — Missing Values on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-61">EP. 61 — Before and After</a></b> (0:41) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_61_Before_and_After.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-47">EP. 47 — Missing Values</a></b> (0:38) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_47_Missing_Values.mp4">Direct MP4</a>
   <br>
-  <i>The checklist wants before and after screenshots. The same one goes in twice.</i>
+  <i>No outage means no recovery time, so the chart gets a zero and a footnote that only shows on hover.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 22, 2026 at 03:53 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 22, 2026 at 11:29 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
