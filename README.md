@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_03_All_in_Favor.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_36_Voice_Control.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-03">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-03.jpg" alt="Watch EP. 03 — All in Favor on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-36">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-36.jpg" alt="Watch EP. 36 — Voice Control on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-03">EP. 03 — All in Favor</a></b> (1:19) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_03_All_in_Favor.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-36">EP. 36 — Voice Control</a></b> (0:46) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_36_Voice_Control.mp4">Direct MP4</a>
   <br>
-  <i>Unanimous consensus, provided nobody checks what they voted for.</i>
+  <i>Brain takes remote control of a view-only screen share. By voice.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 23, 2026 at 13:39 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 23, 2026 at 19:56 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
