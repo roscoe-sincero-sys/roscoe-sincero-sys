@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_45_Expected_Impact.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_20_The_Eight_Minute_Audit.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-45">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-45.jpg" alt="Watch EP. 45 — Expected Impact on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-20">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-20.jpg" alt="Watch EP. 20 — The Eight Minute Audit on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-45">EP. 45 — Expected Impact</a></b> (0:46) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_45_Expected_Impact.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-20">EP. 20 — The Eight Minute Audit</a></b> (0:53) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_20_The_Eight_Minute_Audit.mp4">Direct MP4</a>
   <br>
-  <i>The change form asks what a production drill will cost customers. The drill moves to staging, and so does the chart.</i>
+  <i>100% successful sign-ins—as long as 'Include Failed Attempts' stays locked.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 25, 2026 at 05:53 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 25, 2026 at 13:38 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
