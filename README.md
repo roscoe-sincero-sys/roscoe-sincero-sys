@@ -5,11 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_92_Click_Better.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_72_All_Copy_No_Paste.mp4 -->
 <p align="center">
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/">Click Better</a></b> · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_92_Click_Better.mp4">Direct MP4</a>
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-72">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-72.jpg" alt="Watch EP. 72 — All Copy No Paste on Dead Buttons Theater" width="720">
+  </a>
   <br>
-  <sub>🎲 Random episode updated: Dec 25, 2026 at 23:56 UTC</sub>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-72">EP. 72 — All Copy No Paste</a></b> (0:59) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_72_All_Copy_No_Paste.mp4">Direct MP4</a>
+  <br>
+  <i>Initiate Duplication Request goes straight to production, and Submit for Placement Review stays grey.</i>
+  <br>
+  <sub>🎲 Random episode updated: Dec 26, 2026 at 05:46 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
