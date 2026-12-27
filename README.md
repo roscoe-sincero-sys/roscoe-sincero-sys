@@ -5,11 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_06_Works_for_Me.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_65_As_Written.mp4 -->
 <p align="center">
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/">Works for Me</a></b> · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_06_Works_for_Me.mp4">Direct MP4</a>
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-65">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-65.jpg" alt="Watch EP. 65 — As Written on Dead Buttons Theater" width="720">
+  </a>
   <br>
-  <sub>🎲 Random episode updated: Dec 26, 2026 at 21:44 UTC</sub>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-65">EP. 65 — As Written</a></b> (0:40) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_65_As_Written.mp4">Direct MP4</a>
+  <br>
+  <i>The objection goes in the draft, which the board can't see, and the approved minutes leave it out.</i>
+  <br>
+  <sub>🎲 Random episode updated: Dec 27, 2026 at 01:28 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
