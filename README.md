@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_10_All_Tests_Passed.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_58_Repeat_Daily.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-10">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-10.jpg" alt="Watch EP. 10 — All Tests Passed on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-58">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-58.jpg" alt="Watch EP. 58 — Repeat Daily on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-10">EP. 10 — All Tests Passed</a></b> (1:02) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_10_All_Tests_Passed.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-58">EP. 58 — Repeat Daily</a></b> (0:33) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_58_Repeat_Daily.mp4">Direct MP4</a>
   <br>
-  <i>Green across the board—just right before the last button change.</i>
+  <i>The meeting has to come before the next outage, so it repeats every day at 4:55.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 29, 2026 at 02:21 UTC</sub>
+  <sub>🎲 Random episode updated: Dec 29, 2026 at 10:51 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
