@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_29_The_Other_Certificate.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_06_Works_for_Me.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-29">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-29.jpg" alt="Watch EP. 29 — The Other Certificate on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-06">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-06.jpg" alt="Watch EP. 06 — Works for Me on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-29">EP. 29 — The Other Certificate</a></b> (0:52) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_29_The_Other_Certificate.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-06">EP. 06 — Works for Me</a></b> (1:06) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_06_Works_for_Me.mp4">Direct MP4</a>
   <br>
-  <i>Same 'Your connection is not private' warning. Brand-new timestamp.</i>
+  <i>The oldest closing statement in software engineering.</i>
   <br>
-  <sub>🎲 Random episode updated: Dec 31, 2026 at 18:40 UTC</sub>
+  <sub>🎲 Random episode updated: Jan 1, 2027 at 00:27 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
