@@ -5,17 +5,17 @@ I design SQL Server databases (I think) by day, and stumble with AI tools by nig
 **Dead Buttons Theater:** A cozy online screening room for short, AI-generated, retro-illustrated comedy sketches about everyday office life—pointless video calls, stubborn software, and buttons that proudly do nothing when you click them. Drop in to watch a quick episode, dim the lights, save favorites for later, or let it pick a random sketch for you at **[Dead Buttons Theater](https://roscoe-sincero-sys.github.io/dead-buttons-theater/)** (or browse the [repository](https://github.com/roscoe-sincero-sys/dead-buttons-theater)).
 
 <!-- DEAD_BUTTONS_START -->
-<!-- dead-buttons-file: Dead_Buttons_71_Leaves_the_Building.mp4 -->
+<!-- dead-buttons-file: Dead_Buttons_20_The_Eight_Minute_Audit.mp4 -->
 <p align="center">
-  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-71">
-    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-71.jpg" alt="Watch EP. 71 — Leaves the Building on Dead Buttons Theater" width="720">
+  <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-20">
+    <img src="https://roscoe-sincero-sys.github.io/dead-buttons-theater/posters/ep-20.jpg" alt="Watch EP. 20 — The Eight Minute Audit on Dead Buttons Theater" width="720">
   </a>
   <br>
-  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-71">EP. 71 — Leaves the Building</a></b> (1:43) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_71_Leaves_the_Building.mp4">Direct MP4</a>
+  <b>▶ <a href="https://roscoe-sincero-sys.github.io/dead-buttons-theater/?ep=ep-20">EP. 20 — The Eight Minute Audit</a></b> (0:53) · <a href="https://raw.githubusercontent.com/roscoe-sincero-sys/dead-buttons-theater/main/Assets/Dead_Buttons_20_The_Eight_Minute_Audit.mp4">Direct MP4</a>
   <br>
-  <i>Copy and Paste is disabled, because training creates curiosity and curiosity is how data leaves the building.</i>
+  <i>100% successful sign-ins—as long as 'Include Failed Attempts' stays locked.</i>
   <br>
-  <sub>🎲 Random episode updated: Jan 1, 2027 at 08:10 UTC</sub>
+  <sub>🎲 Random episode updated: Jan 1, 2027 at 16:38 UTC</sub>
 </p>
 <!-- DEAD_BUTTONS_END -->
 
